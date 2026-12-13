@@ -7,6 +7,8 @@ A gory horror VR game prototype built with three.js and WebXR. Plays in a headse
 - **Be the Monster**: Backrooms, Pool, School, Factory maps with 1 Monster, 2 Monsters, Infection and Shapeshifter types.
 - **Round rules**: 5-minute round, then survivors get a gun for 1 minute to kill the monster. AI players fill the room when you are alone.
 - **Grab and rip**: as a monster, get close and click, press E or pull the trigger to grab a survivor. After a short struggle the head is ripped off, revealing bones and guts, and only then do they die. In Infection mode grabbed survivors turn into monsters instead.
+- **Shapeshifter**: the monster looks like a normal survivor. When it grabs someone it crawls out of its body (leaving a gutted husk), rips the victim's head off, then slips into the victim's body and blends in again. All shapeshifters are forced out at gun time.
+- **Gun**: reset every round and only given to survivors for the final minute.
 - **Home**: shop with cosmetics, mirror, and a computer for color codes and friend codes (online play is not implemented yet).
 - **Maps**: textured rooms with wall collision, flickering lights and props (Backrooms maze, pool hall, school with classrooms, factory, FNAF pizzeria with animatronics and office, mines with rails and lanterns). Choose "AI Monster Pack" so AI players join you as monsters.
 
