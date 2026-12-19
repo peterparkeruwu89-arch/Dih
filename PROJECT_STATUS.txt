@@ -1,0 +1,3 @@
+AXO TAG — Current deliverable: Unity C# starter source + setup guide + axolotl concept reference.
+Not yet: compiled APK, tested Quest build, rigged 3D axolotl model, finished maps, or online multiplayer.
+Target: Meta Quest 3 / 3S; cartoony Gorilla Tag-inspired arm locomotion.
